@@ -39,7 +39,7 @@ The implementation shows a clean remote data binding architecture where the Pivo
 
 ### 1. Start the SQL Server Service
 
-Ensure the SQL Server service is running on your machine. The sample expects the server to be reachable via the `Server` value configured in the connection string (for example `localhost` or `SYNCLAPN-40224`).
+Ensure the SQL Server service is running on your machine. The sample expects the server to be reachable via the `Server` value configured in the connection string (for example `localhost`).
 
 Verify the service status with:
 
@@ -99,7 +99,7 @@ The connection string is configured in `appsettings.json` under the `SQLServer` 
 ```json
 {
   "ConnectionStrings": {
-    "SQLServer": "Server=SYNCLAPN-40224;Database=OrderDB;User Id=sa;Password=sa@1234;TrustServerCertificate=True;"
+    "SQLServer": "Server=<SERVER_NAME>;Database=<DATABASE_NAME>;User Id=<USER_ID>;Password=<PASSWORD>;TrustServerCertificate=True;"
   }
 }
 ```
