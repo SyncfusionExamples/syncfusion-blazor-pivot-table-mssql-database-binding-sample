@@ -380,7 +380,7 @@ If CSS or scripts fail to load, check the browser developer tools (F12) for 404 
 
 ## Full Documentation
 
-For detailed, step-by-step instructions including complete code examples, controller implementations, connection string configuration, CRUD operations, and advanced SQL Server integration scenarios, refer to the [Pivot Table documentation for SQL Server](https://blazor.syncfusion.com/documentation/pivot-table/connecting-to-data-source/microsoft-sql-server).
+For detailed, step-by-step instructions including complete code examples, controller implementations, connection string configuration, CRUD operations, and advanced SQL Server integration scenarios, refer to the [Pivot Table documentation for SQL Server](https://help.syncfusion.com/grid-sdk/blazor/pivot-table/connecting-to-data-source/microsoft-sql-server).
 
 ## Support and Feedback
 
